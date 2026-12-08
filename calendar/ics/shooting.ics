@@ -46,14 +46,14 @@ UID:shooting-69th-national-shooting-championship-competitions-nrai-pistol-2
  0261126@kinetic.curiosta.com
 DTSTAMP:20261106T000000Z
 DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270104
 SUMMARY:69th National Shooting Championship Competitions (NRAI): Pistol
 LOCATION:M P Shooting Academy\, Bhopal\, Madhya Pradesh
 DESCRIPTION:M P Shooting Academy\, Bhopal\, Madhya Pradesh\nOfficial page: 
- https://www.thenrai.in/details.aspx?view=8622\nKinetic Sport shooting page
+ https://www.thenrai.in/details.aspx?view=8639\nKinetic Sport shooting page
  : https://kinetic.curiosta.com/shooting/\nDates as announced by the organi
  ser: check the official page before you plan.
-URL:https://www.thenrai.in/details.aspx?view=8622
+URL:https://www.thenrai.in/details.aspx?view=8639
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -89,6 +89,26 @@ DESCRIPTION:Gachibowli Shooting Range\, Hyderabad\, Telangana. Rifle\, pist
  kinetic.curiosta.com/shooting/\nDates as announced by the organiser: check
   the official page before you plan.
 URL:https://www.thenrai.in/details.aspx?view=8625
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shooting-5th-digvijay-singh-memorial-shooting-championship-2026-shotgun
+ -restricted-entry-20261220@kinetic.curiosta.com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20270103
+SUMMARY:5th Digvijay Singh Memorial Shooting Championship 2026 (Shotgun\, r
+ estricted entry)
+LOCATION:Dr Karni Singh Shooting Ranges\, New Delhi. Shotgun events (Trap a
+ nd Skeet). Restricted entry: only athletes who took part in the 69th NSCC 
+ and achieved the minimum qualifying score (MQS)
+DESCRIPTION:Dr Karni Singh Shooting Ranges\, New Delhi. Shotgun events (Tra
+ p and Skeet). Restricted entry: only athletes who took part in the 69th NS
+ CC and achieved the minimum qualifying score (MQS)\nOfficial page: https:/
+ /www.thenrai.in/details.aspx?view=8649\nKinetic Sport shooting page: https
+ ://kinetic.curiosta.com/shooting/\nDates as announced by the organiser: ch
+ eck the official page before you plan.
+URL:https://www.thenrai.in/details.aspx?view=8649
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

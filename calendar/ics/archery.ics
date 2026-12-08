@@ -39,11 +39,37 @@ URL:https://www.indianarchery.org/calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:archery-43rd-ntpc-sub-junior-national-archery-championship-20270206@kin
+UID:archery-16th-ntpc-cherukuri-lenin-volga-memorial-mini-u-15-8th-ntpc-che
+ rukuri-lenin-volga-memorial-kids-u-10-open-3rd-ntpc-cherukuri-lenin-volga-
+ memorial-kids-u-13-open-national-archery-championship-20261225@kinetic.cur
+ iosta.com
+DTSTAMP:20261030T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270105
+SUMMARY:16th NTPC Cherukuri Lenin Volga Memorial Mini (U-15)\, 8th NTPC Che
+ rukuri Lenin Volga Memorial Kids (U-10) (Open) & 3rd NTPC Cherukuri Lenin 
+ Volga Memorial Kids (U-13) (Open) National Archery Championship
+LOCATION:VIT-AP University\, Near Assembly\, Amaravathi (AP New Capital Cit
+ y)\, Andhra Pradesh
+DESCRIPTION:VIT-AP University\, Near Assembly\, Amaravathi (AP New Capital 
+ City)\, Andhra Pradesh\nOfficial page: https://www.indianarchery.org/api/f
+ ile/16th_NTPC_Cherukuri_Lenin_Volga_Mini_U-15_8th_NTPC_Kids_U-10_Open_3rd_
+ NTPC_Kids_U-13_Open_National_Archery_Championship_at_Amaravathi_Andhra_Pra
+ desh_from_25th_Dec_2026_to_4th_Jan_2027.pdf\nKinetic Archery page: https:/
+ /kinetic.curiosta.com/archery/\nDates as announced by the organiser: check
+  the official page before you plan.
+URL:https://www.indianarchery.org/api/file/16th_NTPC_Cherukuri_Lenin_Volga_
+ Mini_U-15_8th_NTPC_Kids_U-10_Open_3rd_NTPC_Kids_U-13_Open_National_Archery
+ _Championship_at_Amaravathi_Andhra_Pradesh_from_25th_Dec_2026_to_4th_Jan_2
+ 027.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:archery-43rd-ntpc-sub-junior-national-archery-championship-20270202@kin
  etic.curiosta.com
 DTSTAMP:20261030T000000Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270216
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270212
 SUMMARY:43rd NTPC Sub-Junior National Archery Championship
 LOCATION:M.A. Stadium\, Jammu\, Jammu & Kashmir
 DESCRIPTION:M.A. Stadium\, Jammu\, Jammu & Kashmir\nOfficial page: https://
