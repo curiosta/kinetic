@@ -24,4 +24,19 @@ DESCRIPTION:Sabarmati Riverfront\, Ahmedabad\, Gujarat\nOfficial page: http
 URL:https://www.ironman.com/races/im703-amdavad
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:triathlon-ironman-70-3-chennai-first-edition-20270307@kinetic.curiosta.
+ com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:IRONMAN 70.3 Chennai (first edition)
+LOCATION:Chennai\, Tamil Nadu (transition at Kovalam Beach)
+DESCRIPTION:Chennai\, Tamil Nadu (transition at Kovalam Beach)\nOfficial pa
+ ge: https://www.ironman.com/races/im703-chennai\nKinetic Triathlon page: h
+ ttps://kinetic.curiosta.com/triathlon/\nDates as announced by the organise
+ r: check the official page before you plan.
+URL:https://www.ironman.com/races/im703-chennai
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

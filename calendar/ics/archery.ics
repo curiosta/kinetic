@@ -39,6 +39,21 @@ URL:https://www.indianarchery.org/calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:archery-8th-ntpc-para-archery-men-women-national-championship-20261215@
+ kinetic.curiosta.com
+DTSTAMP:20261030T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261222
+SUMMARY:8th NTPC Para Archery (Men & Women) National Championship
+LOCATION:Kochi\, Kerala
+DESCRIPTION:Kochi\, Kerala\nOfficial page: https://www.indianarchery.org/ap
+ i/file/pdf1793538176592efhma.pdf\nKinetic Archery page: https://kinetic.cu
+ riosta.com/archery/\nDates as announced by the organiser: check the offici
+ al page before you plan.
+URL:https://www.indianarchery.org/api/file/pdf1793538176592efhma.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:archery-16th-ntpc-cherukuri-lenin-volga-memorial-mini-u-15-8th-ntpc-che
  rukuri-lenin-volga-memorial-kids-u-10-open-3rd-ntpc-cherukuri-lenin-volga-
  memorial-kids-u-13-open-national-archery-championship-20261225@kinetic.cur

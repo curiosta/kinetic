@@ -284,6 +284,21 @@ URL:https://www.jktyremotorsport.com/calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:archery-8th-ntpc-para-archery-men-women-national-championship-20261215@
+ kinetic.curiosta.com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261222
+SUMMARY:8th NTPC Para Archery (Men & Women) National Championship
+LOCATION:Kochi\, Kerala
+DESCRIPTION:Kochi\, Kerala\nOfficial page: https://www.indianarchery.org/ap
+ i/file/pdf1793538176592efhma.pdf\nKinetic Archery page: https://kinetic.cu
+ riosta.com/archery/\nDates as announced by the organiser: check the offici
+ al page before you plan.
+URL:https://www.indianarchery.org/api/file/pdf1793538176592efhma.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:shooting-khelo-india-youth-games-2026-shooting-selection-only-youth-ath
  letes-20261216@kinetic.curiosta.com
 DTSTAMP:20261106T000000Z
@@ -493,6 +508,21 @@ DESCRIPTION:Sälen to Mora\, Dalarna\, Sweden\nOfficial page: https://vasal
  tps://kinetic.curiosta.com/skiing-snowboarding/\nDates as announced by the
   organiser: check the official page before you plan.
 URL:https://vasaloppet.se/en/ski/oppet-spar-sunday/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:triathlon-ironman-70-3-chennai-first-edition-20270307@kinetic.curiosta.
+ com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:IRONMAN 70.3 Chennai (first edition)
+LOCATION:Chennai\, Tamil Nadu (transition at Kovalam Beach)
+DESCRIPTION:Chennai\, Tamil Nadu (transition at Kovalam Beach)\nOfficial pa
+ ge: https://www.ironman.com/races/im703-chennai\nKinetic Triathlon page: h
+ ttps://kinetic.curiosta.com/triathlon/\nDates as announced by the organise
+ r: check the official page before you plan.
+URL:https://www.ironman.com/races/im703-chennai
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
