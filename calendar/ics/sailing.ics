@@ -22,4 +22,19 @@ DESCRIPTION:Mumbai\nOfficial page: https://www.yai.org.in/\nKinetic Sailing
 URL:https://www.yai.org.in/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:sailing-sail-india-2027-yai-senior-national-championship-2027-20270127@
+ kinetic.curiosta.com
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270203
+SUMMARY:Sail India 2027 (YAI Senior National Championship 2027)
+LOCATION:Girgaon Chowpatty\, Marine Drive\, Mumbai\, Maharashtra
+DESCRIPTION:Girgaon Chowpatty\, Marine Drive\, Mumbai\, Maharashtra\nOffici
+ al page: https://www.yai.org.in/images/pdf/2026/NOR_Sail%20India%202027.pd
+ f\nKinetic Sailing page: https://kinetic.curiosta.com/sailing/\nDates as a
+ nnounced by the organiser: check the official page before you plan.
+URL:https://www.yai.org.in/images/pdf/2026/NOR_Sail%20India%202027.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

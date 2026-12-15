@@ -104,4 +104,17 @@ DESCRIPTION:Bengaluru\nOfficial page: https://tcsworld10k.procam.in/\nKinet
 URL:https://tcsworld10k.procam.in/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:running-ladakh-marathon-20270909@kinetic.curiosta.com
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270913
+SUMMARY:Ladakh Marathon
+LOCATION:Leh\, Ladakh
+DESCRIPTION:Leh\, Ladakh\nOfficial page: https://ladakhmarathon.com/\nKinet
+ ic Running page: https://kinetic.curiosta.com/running/\nDates as announced
+  by the organiser: check the official page before you plan.
+URL:https://ladakhmarathon.com/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

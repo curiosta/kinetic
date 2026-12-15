@@ -319,6 +319,28 @@ URL:https://www.thenrai.in/details.aspx?view=8625
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:archery-khelo-india-youth-games-2026-archery-restricted-entry-20261217@
+ kinetic.curiosta.com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261222
+SUMMARY:Khelo India Youth Games 2026: Archery (restricted entry)
+LOCATION:Sardar Patel Stadium\, Khammam\, Telangana. Restricted entry: sele
+ ction only\, youth athletes (six archers born on or after 1 January 2009\,
+  picked by the AAI national ranking)
+DESCRIPTION:Sardar Patel Stadium\, Khammam\, Telangana. Restricted entry: s
+ election only\, youth athletes (six archers born on or after 1 January 200
+ 9\, picked by the AAI national ranking)\nOfficial page: https://www.indian
+ archery.org/api/file/AAI_Letter_for_Information_Regarding_Selection_of_Eli
+ gible_Archers_for_Participation_in_Khelo_India_Youth_Games_2026.pdf\nKinet
+ ic Archery page: https://kinetic.curiosta.com/archery/\nDates as announced
+  by the organiser: check the official page before you plan.
+URL:https://www.indianarchery.org/api/file/AAI_Letter_for_Information_Regar
+ ding_Selection_of_Eligible_Archers_for_Participation_in_Khelo_India_Youth_
+ Games_2026.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:running-tata-steel-world-25k-kolkata-20261220@kinetic.curiosta.com
 DTSTAMP:20261106T000000Z
 DTSTART;VALUE=DATE:20261220
@@ -391,6 +413,75 @@ DESCRIPTION:Mumbai\nOfficial page: https://tatamumbaimarathon.procam.in/rac
  ial page before you plan.
 URL:https://tatamumbaimarathon.procam.in/race-categories/marathon/informati
  on
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:skiing-snowboarding-7th-khelo-india-winter-games-2027-20270119@kinetic.
+ curiosta.com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270126
+SUMMARY:7th Khelo India Winter Games 2027
+LOCATION:UT of Ladakh (venues not named\; these are the dates of the Games 
+ as a whole\, and the order does not split ice and snow events)
+DESCRIPTION:UT of Ladakh (venues not named\; these are the dates of the Gam
+ es as a whole\, and the order does not split ice and snow events)\nOfficia
+ l page: https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/u
+ ploads/2026/11/20261112897836374.pdf\nKinetic Skiing & snowboarding page: 
+ https://kinetic.curiosta.com/skiing-snowboarding/\nDates as announced by t
+ he organiser: check the official page before you plan.
+URL:https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/upload
+ s/2026/11/20261112897836374.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ice-skating-7th-khelo-india-winter-games-2027-20270119@kinetic.curiosta
+ .com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270126
+SUMMARY:7th Khelo India Winter Games 2027
+LOCATION:UT of Ladakh (venues not named\; these are the dates of the Games 
+ as a whole\, and the order does not split ice and snow events)
+DESCRIPTION:UT of Ladakh (venues not named\; these are the dates of the Gam
+ es as a whole\, and the order does not split ice and snow events)\nOfficia
+ l page: https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/u
+ ploads/2026/11/20261112897836374.pdf\nKinetic Ice skating page: https://ki
+ netic.curiosta.com/ice-skating/\nDates as announced by the organiser: chec
+ k the official page before you plan.
+URL:https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/upload
+ s/2026/11/20261112897836374.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sailing-sail-india-2027-yai-senior-national-championship-2027-20270127@
+ kinetic.curiosta.com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270203
+SUMMARY:Sail India 2027 (YAI Senior National Championship 2027)
+LOCATION:Girgaon Chowpatty\, Marine Drive\, Mumbai\, Maharashtra
+DESCRIPTION:Girgaon Chowpatty\, Marine Drive\, Mumbai\, Maharashtra\nOffici
+ al page: https://www.yai.org.in/images/pdf/2026/NOR_Sail%20India%202027.pd
+ f\nKinetic Sailing page: https://kinetic.curiosta.com/sailing/\nDates as a
+ nnounced by the organiser: check the official page before you plan.
+URL:https://www.yai.org.in/images/pdf/2026/NOR_Sail%20India%202027.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:windsurfing-sail-india-2027-yai-senior-national-championship-2027-iqfoi
+ l-20270127@kinetic.curiosta.com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270203
+SUMMARY:Sail India 2027 (YAI Senior National Championship 2027\, iQFOiL)
+LOCATION:Girgaon Chowpatty\, Marine Drive\, Mumbai\, Maharashtra
+DESCRIPTION:Girgaon Chowpatty\, Marine Drive\, Mumbai\, Maharashtra\nOffici
+ al page: https://www.yai.org.in/images/pdf/2026/NOR_Sail%20India%202027.pd
+ f\nKinetic Windsurfing page: https://kinetic.curiosta.com/windsurfing/\nDa
+ tes as announced by the organiser: check the official page before you plan
+ .
+URL:https://www.yai.org.in/images/pdf/2026/NOR_Sail%20India%202027.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -551,6 +642,19 @@ DESCRIPTION:Bengaluru\nOfficial page: https://tcsworld10k.procam.in/\nKinet
  ic Running page: https://kinetic.curiosta.com/running/\nDates as announced
   by the organiser: check the official page before you plan.
 URL:https://tcsworld10k.procam.in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:running-ladakh-marathon-20270909@kinetic.curiosta.com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270913
+SUMMARY:Ladakh Marathon
+LOCATION:Leh\, Ladakh
+DESCRIPTION:Leh\, Ladakh\nOfficial page: https://ladakhmarathon.com/\nKinet
+ ic Running page: https://kinetic.curiosta.com/running/\nDates as announced
+  by the organiser: check the official page before you plan.
+URL:https://ladakhmarathon.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

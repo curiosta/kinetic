@@ -10,6 +10,25 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:skiing-snowboarding-7th-khelo-india-winter-games-2027-20270119@kinetic.
+ curiosta.com
+DTSTAMP:20261026T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270126
+SUMMARY:7th Khelo India Winter Games 2027
+LOCATION:UT of Ladakh (venues not named\; these are the dates of the Games 
+ as a whole\, and the order does not split ice and snow events)
+DESCRIPTION:UT of Ladakh (venues not named\; these are the dates of the Gam
+ es as a whole\, and the order does not split ice and snow events)\nOfficia
+ l page: https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/u
+ ploads/2026/11/20261112897836374.pdf\nKinetic Skiing & snowboarding page: 
+ https://kinetic.curiosta.com/skiing-snowboarding/\nDates as announced by t
+ he organiser: check the official page before you plan.
+URL:https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/upload
+ s/2026/11/20261112897836374.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:skiing-snowboarding-vasaloppet-ppet-sp-r-sunday-90-km-classic-ski-leisu
  re-20270228@kinetic.curiosta.com
 DTSTAMP:20261026T000000Z
