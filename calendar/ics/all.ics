@@ -401,6 +401,21 @@ URL:https://www.indianarchery.org/api/file/16th_NTPC_Cherukuri_Lenin_Volga_
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:rock-climbing-2nd-badami-rock-festival-2026-20261226@kinetic.curiosta.c
+ om
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261228
+SUMMARY:2nd Badami Rock Festival 2026
+LOCATION:Badami\, Karnataka
+DESCRIPTION:Badami\, Karnataka\nOfficial page: https://gethnaa.org/badami-r
+ ock-festival-2026-copy\nKinetic Rock climbing page: https://kinetic.curios
+ ta.com/rock-climbing/\nDates as announced by the organiser: check the offi
+ cial page before you plan.
+URL:https://gethnaa.org/badami-rock-festival-2026-copy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:running-tata-mumbai-marathon-20270117@kinetic.curiosta.com
 DTSTAMP:20261106T000000Z
 DTSTART;VALUE=DATE:20270117
