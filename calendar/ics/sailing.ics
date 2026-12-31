@@ -37,4 +37,43 @@ DESCRIPTION:Girgaon Chowpatty\, Marine Drive\, Mumbai\, Maharashtra\nOffici
 URL:https://www.yai.org.in/images/pdf/2026/NOR_Sail%20India%202027.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:sailing-sail-goa-20270407@kinetic.curiosta.com
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270412
+SUMMARY:Sail Goa
+LOCATION:Dona Paula\, Goa
+DESCRIPTION:Dona Paula\, Goa\nOfficial page: https://www.yai.org.in/events\
+ nKinetic Sailing page: https://kinetic.curiosta.com/sailing/\nDates as ann
+ ounced by the organiser: check the official page before you plan.
+URL:https://www.yai.org.in/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sailing-yai-youth-nationals-2027-20270502@kinetic.curiosta.com
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270511
+SUMMARY:YAI Youth Nationals 2027
+LOCATION:HBTC\, Marve
+DESCRIPTION:HBTC\, Marve\nOfficial page: https://www.yai.org.in/events\nKin
+ etic Sailing page: https://kinetic.curiosta.com/sailing/\nDates as announc
+ ed by the organiser: check the official page before you plan.
+URL:https://www.yai.org.in/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sailing-18th-monsoon-regatta-yai-20270601@kinetic.curiosta.com
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270607
+SUMMARY:18th Monsoon Regatta (YAI)
+LOCATION:Hussain Sagar\, Hyderabad
+DESCRIPTION:Hussain Sagar\, Hyderabad\nOfficial page: https://www.yai.org.i
+ n/events\nKinetic Sailing page: https://kinetic.curiosta.com/sailing/\nDat
+ es as announced by the organiser: check the official page before you plan.
+URL:https://www.yai.org.in/events
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

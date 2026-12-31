@@ -617,6 +617,21 @@ URL:https://vasaloppet.se/en/ski/oppet-spar-sunday/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:archery-3rd-khelo-india-para-games-para-archery-20270301@kinetic.curios
+ ta.com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270309
+SUMMARY:3rd Khelo India Para Games: Para Archery
+LOCATION:Jawaharlal Nehru Stadium\, Delhi
+DESCRIPTION:Jawaharlal Nehru Stadium\, Delhi\nOfficial page: https://www.in
+ dianarchery.org/calendar\nKinetic Archery page: https://kinetic.curiosta.c
+ om/archery/\nDates as announced by the organiser: check the official page 
+ before you plan.
+URL:https://www.indianarchery.org/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:triathlon-ironman-70-3-chennai-first-edition-20270307@kinetic.curiosta.
  com
 DTSTAMP:20261106T000000Z
@@ -647,6 +662,32 @@ URL:https://vasaloppet.se/en/ski/vasaloppet/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sailing-sail-goa-20270407@kinetic.curiosta.com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270412
+SUMMARY:Sail Goa
+LOCATION:Dona Paula\, Goa
+DESCRIPTION:Dona Paula\, Goa\nOfficial page: https://www.yai.org.in/events\
+ nKinetic Sailing page: https://kinetic.curiosta.com/sailing/\nDates as ann
+ ounced by the organiser: check the official page before you plan.
+URL:https://www.yai.org.in/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:windsurfing-sail-goa-iqfoil-techno-293-20270407@kinetic.curiosta.com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270412
+SUMMARY:Sail Goa (iQFOiL\, Techno 293)
+LOCATION:Dona Paula\, Goa
+DESCRIPTION:Dona Paula\, Goa\nOfficial page: https://www.yai.org.in/events\
+ nKinetic Windsurfing page: https://kinetic.curiosta.com/windsurfing/\nDate
+ s as announced by the organiser: check the official page before you plan.
+URL:https://www.yai.org.in/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:running-tcs-world-10k-bengaluru-20270425@kinetic.curiosta.com
 DTSTAMP:20261106T000000Z
 DTSTART;VALUE=DATE:20270425
@@ -660,6 +701,60 @@ URL:https://tcsworld10k.procam.in/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sailing-yai-youth-nationals-2027-20270502@kinetic.curiosta.com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270511
+SUMMARY:YAI Youth Nationals 2027
+LOCATION:HBTC\, Marve
+DESCRIPTION:HBTC\, Marve\nOfficial page: https://www.yai.org.in/events\nKin
+ etic Sailing page: https://kinetic.curiosta.com/sailing/\nDates as announc
+ ed by the organiser: check the official page before you plan.
+URL:https://www.yai.org.in/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:windsurfing-yai-youth-nationals-2027-iqfoil-techno-293-20270502@kinetic
+ .curiosta.com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270511
+SUMMARY:YAI Youth Nationals 2027 (iQFOiL\, Techno 293)
+LOCATION:HBTC\, Marve
+DESCRIPTION:HBTC\, Marve\nOfficial page: https://www.yai.org.in/events\nKin
+ etic Windsurfing page: https://kinetic.curiosta.com/windsurfing/\nDates as
+  announced by the organiser: check the official page before you plan.
+URL:https://www.yai.org.in/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:surfing-isa-world-surfing-games-20270522@kinetic.curiosta.com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270531
+SUMMARY:ISA World Surfing Games
+LOCATION:La Bocana - El Sunzal\, El Salvador
+DESCRIPTION:La Bocana - El Sunzal\, El Salvador\nOfficial page: https://isa
+ surf.org/event/2027-isa-world-surfing-games/\nKinetic Surfing page: https:
+ //kinetic.curiosta.com/surfing/\nDates as announced by the organiser: chec
+ k the official page before you plan.
+URL:https://isasurf.org/event/2027-isa-world-surfing-games/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sailing-18th-monsoon-regatta-yai-20270601@kinetic.curiosta.com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270607
+SUMMARY:18th Monsoon Regatta (YAI)
+LOCATION:Hussain Sagar\, Hyderabad
+DESCRIPTION:Hussain Sagar\, Hyderabad\nOfficial page: https://www.yai.org.i
+ n/events\nKinetic Sailing page: https://kinetic.curiosta.com/sailing/\nDat
+ es as announced by the organiser: check the official page before you plan.
+URL:https://www.yai.org.in/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:running-ladakh-marathon-20270909@kinetic.curiosta.com
 DTSTAMP:20261106T000000Z
 DTSTART;VALUE=DATE:20270909
@@ -670,6 +765,20 @@ DESCRIPTION:Leh\, Ladakh\nOfficial page: https://ladakhmarathon.com/\nKinet
  ic Running page: https://kinetic.curiosta.com/running/\nDates as announced
   by the organiser: check the official page before you plan.
 URL:https://ladakhmarathon.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:running-tata-steel-world-25k-kolkata-20271219@kinetic.curiosta.com
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Tata Steel World 25K Kolkata
+LOCATION:Kolkata\, West Bengal
+DESCRIPTION:Kolkata\, West Bengal\nOfficial page: https://tatasteelworld25k
+ .procam.in/\nKinetic Running page: https://kinetic.curiosta.com/running/\n
+ Dates as announced by the organiser: check the official page before you pl
+ an.
+URL:https://tatasteelworld25k.procam.in/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

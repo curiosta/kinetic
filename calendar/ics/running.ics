@@ -117,4 +117,18 @@ DESCRIPTION:Leh\, Ladakh\nOfficial page: https://ladakhmarathon.com/\nKinet
 URL:https://ladakhmarathon.com/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:running-tata-steel-world-25k-kolkata-20271219@kinetic.curiosta.com
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Tata Steel World 25K Kolkata
+LOCATION:Kolkata\, West Bengal
+DESCRIPTION:Kolkata\, West Bengal\nOfficial page: https://tatasteelworld25k
+ .procam.in/\nKinetic Running page: https://kinetic.curiosta.com/running/\n
+ Dates as announced by the organiser: check the official page before you pl
+ an.
+URL:https://tatasteelworld25k.procam.in/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

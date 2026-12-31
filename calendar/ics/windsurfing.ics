@@ -56,4 +56,31 @@ DESCRIPTION:Girgaon Chowpatty\, Marine Drive\, Mumbai\, Maharashtra\nOffici
 URL:https://www.yai.org.in/images/pdf/2026/NOR_Sail%20India%202027.pdf
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:windsurfing-sail-goa-iqfoil-techno-293-20270407@kinetic.curiosta.com
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270412
+SUMMARY:Sail Goa (iQFOiL\, Techno 293)
+LOCATION:Dona Paula\, Goa
+DESCRIPTION:Dona Paula\, Goa\nOfficial page: https://www.yai.org.in/events\
+ nKinetic Windsurfing page: https://kinetic.curiosta.com/windsurfing/\nDate
+ s as announced by the organiser: check the official page before you plan.
+URL:https://www.yai.org.in/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:windsurfing-yai-youth-nationals-2027-iqfoil-techno-293-20270502@kinetic
+ .curiosta.com
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270511
+SUMMARY:YAI Youth Nationals 2027 (iQFOiL\, Techno 293)
+LOCATION:HBTC\, Marve
+DESCRIPTION:HBTC\, Marve\nOfficial page: https://www.yai.org.in/events\nKin
+ etic Windsurfing page: https://kinetic.curiosta.com/windsurfing/\nDates as
+  announced by the organiser: check the official page before you plan.
+URL:https://www.yai.org.in/events
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

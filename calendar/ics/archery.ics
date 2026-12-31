@@ -116,4 +116,19 @@ DESCRIPTION:M.A. Stadium\, Jammu\, Jammu & Kashmir\nOfficial page: https://
 URL:https://www.indianarchery.org/calendar
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:archery-3rd-khelo-india-para-games-para-archery-20270301@kinetic.curios
+ ta.com
+DTSTAMP:20261030T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270309
+SUMMARY:3rd Khelo India Para Games: Para Archery
+LOCATION:Jawaharlal Nehru Stadium\, Delhi
+DESCRIPTION:Jawaharlal Nehru Stadium\, Delhi\nOfficial page: https://www.in
+ dianarchery.org/calendar\nKinetic Archery page: https://kinetic.curiosta.c
+ om/archery/\nDates as announced by the organiser: check the official page 
+ before you plan.
+URL:https://www.indianarchery.org/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
