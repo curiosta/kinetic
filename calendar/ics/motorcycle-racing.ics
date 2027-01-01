@@ -26,4 +26,40 @@ URL:https://mrfmotorsports.com/championship/off-road/two-wheeler/mrf-mogrip
  -fmsci-national-supercross-championship-2026/2026/round-3
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:motorcycle-racing-mrf-mmsc-fmsci-indian-national-motorcycle-racing-cham
+ pionship-8-10-jan-2027-20270108@kinetic.curiosta.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:MRF MMSC FMSCI Indian National Motorcycle Racing Championship (8-10
+  Jan 2027)
+LOCATION:Chennai\, Tamil Nadu
+DESCRIPTION:Chennai\, Tamil Nadu\nOfficial page: https://mrfmotorsports.com
+ /championship/on-road/two-wheeler/mrf-mmsc-fmsci-indian-national-motorcycl
+ e-racing-championship-2027\nKinetic Motorcycle racing & off-road page: htt
+ ps://kinetic.curiosta.com/motorcycle-racing/\nDates as announced by the or
+ ganiser: check the official page before you plan.
+URL:https://mrfmotorsports.com/championship/on-road/two-wheeler/mrf-mmsc-fm
+ sci-indian-national-motorcycle-racing-championship-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motorcycle-racing-mrf-mmsc-fmsci-indian-national-motorcycle-racing-cham
+ pionship-5-7-feb-2027-20270205@kinetic.curiosta.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:MRF MMSC FMSCI Indian National Motorcycle Racing Championship (5-7 
+ Feb 2027)
+LOCATION:Chennai\, Tamil Nadu
+DESCRIPTION:Chennai\, Tamil Nadu\nOfficial page: https://mrfmotorsports.com
+ /championship/on-road/two-wheeler/mrf-mmsc-fmsci-indian-national-motorcycl
+ e-racing-championship-2027\nKinetic Motorcycle racing & off-road page: htt
+ ps://kinetic.curiosta.com/motorcycle-racing/\nDates as announced by the or
+ ganiser: check the official page before you plan.
+URL:https://mrfmotorsports.com/championship/on-road/two-wheeler/mrf-mmsc-fm
+ sci-indian-national-motorcycle-racing-championship-2027
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

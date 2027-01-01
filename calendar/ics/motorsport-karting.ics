@@ -39,4 +39,38 @@ DESCRIPTION:Madras International Circuit\, Chennai\nOfficial page: https://
 URL:https://www.jktyremotorsport.com/calendar
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:motorsport-karting-mrf-mmsc-fmsci-indian-national-car-racing-championsh
+ ip-20270122@kinetic.curiosta.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270124
+SUMMARY:MRF MMSC FMSCI Indian National Car Racing Championship
+LOCATION:Chennai\, Tamil Nadu
+DESCRIPTION:Chennai\, Tamil Nadu\nOfficial page: https://mrfmotorsports.com
+ /championship/on-road/four-wheeler/mrf-mmsc-fmsci-indian-national-car-raci
+ ng-championship-2027\nKinetic Karting & motorsport page: https://kinetic.c
+ uriosta.com/motorsport-karting/\nDates as announced by the organiser: chec
+ k the official page before you plan.
+URL:https://mrfmotorsports.com/championship/on-road/four-wheeler/mrf-mmsc-f
+ msci-indian-national-car-racing-championship-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motorsport-karting-blueband-fmsci-indian-national-rally-championship-ro
+ und-6-20270226@kinetic.curiosta.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:BlueBand FMSCI Indian National Rally Championship\, round 6
+LOCATION:Arunachal Pradesh
+DESCRIPTION:Arunachal Pradesh\nOfficial page: https://mrfmotorsports.com/ch
+ ampionship/off-road/four-wheeler/mrf-fmsci-indian-national-rally-champions
+ hip/2027\nKinetic Karting & motorsport page: https://kinetic.curiosta.com/
+ motorsport-karting/\nDates as announced by the organiser: check the offici
+ al page before you plan.
+URL:https://mrfmotorsports.com/championship/off-road/four-wheeler/mrf-fmsci
+ -indian-national-rally-championship/2027
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

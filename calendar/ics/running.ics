@@ -118,6 +118,19 @@ URL:https://ladakhmarathon.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:running-malnad-ultra-20271127@kinetic.curiosta.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Malnad Ultra
+LOCATION:Western Ghats\, Karnataka
+DESCRIPTION:Western Ghats\, Karnataka\nOfficial page: https://malnadultra.c
+ om/\nKinetic Running page: https://kinetic.curiosta.com/running/\nDates as
+  announced by the organiser: check the official page before you plan.
+URL:https://malnadultra.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:running-tata-steel-world-25k-kolkata-20271219@kinetic.curiosta.com
 DTSTAMP:20261020T000000Z
 DTSTART;VALUE=DATE:20271219

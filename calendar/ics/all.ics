@@ -416,6 +416,24 @@ URL:https://gethnaa.org/badami-rock-festival-2026-copy
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:motorcycle-racing-mrf-mmsc-fmsci-indian-national-motorcycle-racing-cham
+ pionship-8-10-jan-2027-20270108@kinetic.curiosta.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:MRF MMSC FMSCI Indian National Motorcycle Racing Championship (8-10
+  Jan 2027)
+LOCATION:Chennai\, Tamil Nadu
+DESCRIPTION:Chennai\, Tamil Nadu\nOfficial page: https://mrfmotorsports.com
+ /championship/on-road/two-wheeler/mrf-mmsc-fmsci-indian-national-motorcycl
+ e-racing-championship-2027\nKinetic Motorcycle racing & off-road page: htt
+ ps://kinetic.curiosta.com/motorcycle-racing/\nDates as announced by the or
+ ganiser: check the official page before you plan.
+URL:https://mrfmotorsports.com/championship/on-road/two-wheeler/mrf-mmsc-fm
+ sci-indian-national-motorcycle-racing-championship-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:running-tata-mumbai-marathon-20270117@kinetic.curiosta.com
 DTSTAMP:20261106T000000Z
 DTSTART;VALUE=DATE:20270117
@@ -469,6 +487,23 @@ URL:https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/upload
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:motorsport-karting-mrf-mmsc-fmsci-indian-national-car-racing-championsh
+ ip-20270122@kinetic.curiosta.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270124
+SUMMARY:MRF MMSC FMSCI Indian National Car Racing Championship
+LOCATION:Chennai\, Tamil Nadu
+DESCRIPTION:Chennai\, Tamil Nadu\nOfficial page: https://mrfmotorsports.com
+ /championship/on-road/four-wheeler/mrf-mmsc-fmsci-indian-national-car-raci
+ ng-championship-2027\nKinetic Karting & motorsport page: https://kinetic.c
+ uriosta.com/motorsport-karting/\nDates as announced by the organiser: chec
+ k the official page before you plan.
+URL:https://mrfmotorsports.com/championship/on-road/four-wheeler/mrf-mmsc-f
+ msci-indian-national-car-racing-championship-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:sailing-sail-india-2027-yai-senior-national-championship-2027-20270127@
  kinetic.curiosta.com
 DTSTAMP:20261106T000000Z
@@ -512,6 +547,24 @@ DESCRIPTION:M.A. Stadium\, Jammu\, Jammu & Kashmir\nOfficial page: https://
  osta.com/archery/\nDates as announced by the organiser: check the official
   page before you plan.
 URL:https://www.indianarchery.org/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motorcycle-racing-mrf-mmsc-fmsci-indian-national-motorcycle-racing-cham
+ pionship-5-7-feb-2027-20270205@kinetic.curiosta.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:MRF MMSC FMSCI Indian National Motorcycle Racing Championship (5-7 
+ Feb 2027)
+LOCATION:Chennai\, Tamil Nadu
+DESCRIPTION:Chennai\, Tamil Nadu\nOfficial page: https://mrfmotorsports.com
+ /championship/on-road/two-wheeler/mrf-mmsc-fmsci-indian-national-motorcycl
+ e-racing-championship-2027\nKinetic Motorcycle racing & off-road page: htt
+ ps://kinetic.curiosta.com/motorcycle-racing/\nDates as announced by the or
+ ganiser: check the official page before you plan.
+URL:https://mrfmotorsports.com/championship/on-road/two-wheeler/mrf-mmsc-fm
+ sci-indian-national-motorcycle-racing-championship-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -586,6 +639,23 @@ DESCRIPTION:Lonavala\nOfficial page: https://tataultra.com/race.html\nKinet
  ic Running page: https://kinetic.curiosta.com/running/\nDates as announced
   by the organiser: check the official page before you plan.
 URL:https://tataultra.com/race.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motorsport-karting-blueband-fmsci-indian-national-rally-championship-ro
+ und-6-20270226@kinetic.curiosta.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:BlueBand FMSCI Indian National Rally Championship\, round 6
+LOCATION:Arunachal Pradesh
+DESCRIPTION:Arunachal Pradesh\nOfficial page: https://mrfmotorsports.com/ch
+ ampionship/off-road/four-wheeler/mrf-fmsci-indian-national-rally-champions
+ hip/2027\nKinetic Karting & motorsport page: https://kinetic.curiosta.com/
+ motorsport-karting/\nDates as announced by the organiser: check the offici
+ al page before you plan.
+URL:https://mrfmotorsports.com/championship/off-road/four-wheeler/mrf-fmsci
+ -indian-national-rally-championship/2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -765,6 +835,19 @@ DESCRIPTION:Leh\, Ladakh\nOfficial page: https://ladakhmarathon.com/\nKinet
  ic Running page: https://kinetic.curiosta.com/running/\nDates as announced
   by the organiser: check the official page before you plan.
 URL:https://ladakhmarathon.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:running-malnad-ultra-20271127@kinetic.curiosta.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Malnad Ultra
+LOCATION:Western Ghats\, Karnataka
+DESCRIPTION:Western Ghats\, Karnataka\nOfficial page: https://malnadultra.c
+ om/\nKinetic Running page: https://kinetic.curiosta.com/running/\nDates as
+  announced by the organiser: check the official page before you plan.
+URL:https://malnadultra.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
